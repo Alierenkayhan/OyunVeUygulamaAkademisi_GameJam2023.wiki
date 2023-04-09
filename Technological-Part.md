@@ -155,7 +155,12 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## ✍️ Contact
 
-If you have any feedback, please contact me at a.erenkayhan@gmail.com.
+If you have any feedback, please contact us at 
+* Ali Eren Kayhan -> a.erenkayhan@gmail.com
+* Erlin Candas -> erkindivarci@gmail.com
+* İrem Nisa Gündoğdu -> iremnisagundogdu@gmail.com
+* Mehmet Savran -> themehmetsavran@gmail.com
+* Ceren -> ozdetopguloglu@gmail.com
 
 Project Link: [https://github.com/Alierenkayhan/OyunVeUygulamaAkademisi_GameJam2023](https://github.com/Alierenkayhan/OyunVeUygulamaAkademisi_GameJam2023)
 
