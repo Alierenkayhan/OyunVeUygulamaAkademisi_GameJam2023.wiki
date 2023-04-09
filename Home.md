@@ -23,7 +23,7 @@ It is well-prepared for students who are hungry for knowledge in terms of scienc
 ## 🤩 How to Play
 * Input -> Mouse
 * Interactable Objects -> House
-* **Task **-> You should keep the balance between science, entertainment, and gold to pass levels. If any of them become 0, you will lose. If you keep the balance at the end of the time, you will pass the level.
+* **Task** -> You should keep the balance between science, entertainment, and gold to pass levels. If any of them become 0, you will lose. If you keep the balance at the end of the time, you will pass the level.
 
 ## ✍️ Value Propositions
 * Students can understand project management via this game because they can experience that being part of the Academy means not only science but also fun.
