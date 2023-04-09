@@ -27,4 +27,5 @@ It is well-prepared for students who are hungry for knowledge in terms of scienc
 
 ## ✍️ Value Propositions
 * Students can understand project management via this game because they can experience that being part of the Academy means not only science but also fun.
-* Students can 
+* Students can see the relationship between science and fun in the academy.
+
