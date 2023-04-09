@@ -1,6 +1,6 @@
 <img align="left" src="https://github.com/Alierenkayhan/Odev1-Notlarim/blob/main/images/alierenkayhan.png?raw=true" alt="Alierenkayhan" width ="100%" height = "auto"/></p>
 
-# <h1 align="center" > OyunVeUygulamaAkademisi_GameJam2023  </h1>
+# <h1 align="center" > Academy Builder  </h1>
 
 <div align="center">
 
