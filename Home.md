@@ -15,6 +15,8 @@ It is well-prepared for students who are hungry for knowledge in terms of scienc
 
 ![Academy Builder](https://media.discordapp.net/attachments/1094203197746331740/1094313053278978129/image.png?width=670&height=417)
 
+Youtube video link = https://www.youtube.com/watch?v=7y24TQ67wRE&ab_channel=mehmetsavran
+
 ## 🧐 Target group
 * Age -> 13+
 * Work -> Everyone can play
